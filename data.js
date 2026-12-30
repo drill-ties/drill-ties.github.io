@@ -15,8 +15,9 @@ const PROJECTS = [
     title: "Panorama Walk Opening Ceremony",
     client: "INA · FIG",
     category: "Official Ceremony",
-    venueEn: "",
+    venueEn: "Gubongsan Mountain Summit",
     locationEn: "Gwangyang, Korea",
+    date: "2026.10.08",
     desc: "구봉산 정상에 조성된 체험형 전망시설 제막 기념 행사",
     descEn: "Opening ceremony for a new observation landmark atop Gubongsan Mountain.",
     role: [
@@ -301,6 +302,7 @@ const PROJECTS = [
     category: "Live Concert",
     venueEn: "Olympic Park Handball Gymnasium",
     locationEn: "Seoul, Korea",
+    date: "2024.09.07~09.08",
     desc: "디지털 음악 콘텐츠를 대형 라이브 무대와 관객 참여로 확장한 첫번째 라이브 이벤트",
     descEn: "dingo's first live concert, turning digital music content into an arena stage.",
     role: [
@@ -318,11 +320,12 @@ const PROJECTS = [
 
   {
     company: "FIG", year: 2024,
-    title: "HILLSTATE X Incheon Pentaprot Rock Festival 2024",
+    title: "HILLSTATE X Incheon Pentaport Rock Festival 2024",
     client: "Hyundai E&C · FIG",
     category: "Brand Experience",
     venueEn: "Incheon Pentaport Rock Festival",
     locationEn: "Incheon, Korea",
+    date: "2024.08.02~08.04",
     desc: "국내 건설사 최초로 페스티벌 스폰서가 되어 다채로운 구성의 부스와 프로그램 운영",
     descEn: "The first construction brand to sponsor the festival, with booths and programs on site.",
     role: [
@@ -345,6 +348,7 @@ const PROJECTS = [
     category: "Live Concert",
     venueEn: "INSPIRE Arena",
     locationEn: "Incheon, Korea",
+    date: "2024.04.05~04.07",
     desc: "음악과 무대, 관객을 대형 아레나 스케일로 연결한 공연 프로젝트",
     descEn: "An arena-scale show connecting music, stage and audience.",
     role: [
@@ -430,6 +434,8 @@ const PROJECTS = [
     category: "Live Concert",
     venueEn: "Kyung Hee University Grand Peace Palace and more",
     locationEn: "Seoul · Taipei · Jakarta · Macau · Bangkok · Manila · Tokyo",
+    date: "2023.08.04~08.06 (서울)",
+    dateEn: "2023.08.04~08.06 (Seoul)",
     desc: "황민현 미니콘서트 서울 공연 및 아시아 투어 연출",
     descEn: "HWANG MIN HYUN's mini concert in Seoul and its Asia tour.",
     role: [
@@ -449,6 +455,7 @@ const PROJECTS = [
     category: "Live Concert · Exhibition",
     venueEn: "LG Arts Center Seoul",
     locationEn: "Seoul, Korea",
+    date: "2023.12.06~12.17",
     desc: "LG아트센터와 안테나뮤직의 협업을 전시와 라이브로 구현한 이머시브 공연 시리즈",
     descEn: "An immersive series bringing LG Arts Center and Antenna Music together through exhibition and live shows.",
     role: [
@@ -511,6 +518,7 @@ const PROJECTS = [
     category: "VIP Ceremony",
     venueEn: "Leeum Museum of Art",
     locationEn: "Seoul, Korea",
+    date: "2022.09.01",
     desc: "Frieze Seoul 기간 문화·예술 네트워크를 위한 프라이빗 나이트",
     descEn: "A private night for the art and culture network during Frieze Seoul.",
     role: [
@@ -553,6 +561,7 @@ const PROJECTS = [
     category: "Official Ceremony",
     venueEn: "DDP",
     locationEn: "Seoul, Korea",
+    date: "2021.05.30",
     desc: "기후 의제를 정상회의의 메시지·영상·하이브리드 운영으로 전달한 국제행사 개회식",
     descEn: "Opening ceremony of the P4G Seoul Summit, delivering the climate agenda in hybrid format.",
     role: [
@@ -573,7 +582,8 @@ const PROJECTS = [
     category: "Official Ceremony",
     venueEn: "Seoul Air Base",
     locationEn: "Seongnam, Korea",
-    desc: "전사자 147위의 귀환을 국가 의전과 추모의 메시지로 구성한 6·25전쟁 70주년 공식행사 및 유해송환식",
+    date: "2020.06.25",
+    desc: "전사자 147위의 귀환을 국가 의전과 추모의 메시지로 구성한 6·25전쟁 70주년 공식행사 및 유해봉환식",
     descEn: "Official 70th Korean War anniversary ceremony honoring the return of 147 fallen soldiers.",
     role: [
       { en: "Show Direction & Production", ko: "공연 연출 및 제작" },
@@ -677,7 +687,7 @@ const PROJECTS = [
     category: "Official Ceremony",
     venueEn: "Ananti Hotel",
     locationEn: "Busan, Korea",
-    desc: "한-아세안 특별정상회의 정산 만찬 기념 공연",
+    desc: "한-아세안 특별정상회의 정상 만찬 기념 공연",
     descEn: "Cultural performance for the ASEAN-Korea Commemorative Summit welcome dinner.",
     role: [
       { en: "Show Direction & Production", ko: "공연 연출 및 제작" },
@@ -696,6 +706,7 @@ const PROJECTS = [
     category: "Live Concert",
     venueEn: "Panmunjom",
     locationEn: "Korea",
+    date: "2019.04.27",
     desc: "판문점선언 1주년의 의미를 공연과 기념 프로그램으로 전달한 문화행사",
     descEn: "A peace concert marking the first anniversary of the Panmunjom Declaration.",
     role: [
@@ -738,6 +749,7 @@ const PROJECTS = [
     category: "Official Ceremony",
     venueEn: "Cheongwadae (the Blue House)",
     locationEn: "Seoul, Korea",
+    date: "2018.09.10",
     desc: "인도네시아 대통령 국빈방한을 위한 공식 환영·만찬 프로그램",
     descEn: "Official welcome and state dinner program for the Indonesian President's state visit.",
     role: [
@@ -778,6 +790,7 @@ const PROJECTS = [
     category: "Official Ceremony",
     venueEn: "Cheongwadae (the Blue House)",
     locationEn: "Seoul, Korea",
+    date: "2018.05.02",
     desc: "터키 대통령 국빈방문을 위한 공식 환영·만찬 프로그램",
     descEn: "Official welcome and state dinner program for the Turkish President's state visit.",
     role: [
@@ -800,6 +813,7 @@ const PROJECTS = [
     category: "Live Concert",
     venueEn: "East Pyongyang Grand Theatre · Ryugyong Chung Ju-yung Gymnasium",
     locationEn: "Pyongyang, North Korea",
+    date: "2018.04.01, 04.03",
     desc: "남북정상회담의 문화적 교류를 상징한 남측예술단 평양 공연",
     descEn: "Performance by the South Korean art troupe in Pyongyang, marking inter-Korean cultural exchange.",
     role: [
@@ -820,8 +834,9 @@ const PROJECTS = [
     title: "'사랑을 했다' 여름 피크닉 〈PiKONICDAY〉",
     client: "YG ENTERTAINMENT",
     category: "Live Event",
-    venueEn: "반포 한강공원 예빛섬",
+    venueEn: "Yebit Island, Banpo Hangang Park",
     locationEn: "Seoul, Korea",
+    date: "2018.08.04",
     desc: "iKON 퍼블릭 팬 이벤트(체험, 전시, 퍼포먼스 진행)",
     descEn: "A public fan event for iKON with experiences, exhibitions and performances.",
     role: [
@@ -862,6 +877,7 @@ const PROJECTS = [
     category: "Official Ceremony",
     venueEn: "Yeongbingwan State Guest House, Cheongwadae",
     locationEn: "Seoul, Korea",
+    date: "2017.11.07",
     desc: "미국 대통령 국빈방문을 위한 공식 환영·만찬 프로그램",
     descEn: "Official welcome and state dinner program for the US President's state visit.",
     role: [
