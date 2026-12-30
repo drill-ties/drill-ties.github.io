@@ -283,6 +283,7 @@ const PROJECTS = [
     category: "Live Concert",
     venueEn: "YES24 Live Hall and more",
     locationEn: "Seoul · Tokyo · Taipei · Bangkok",
+    date: "2023~2024",
     desc: "백호 미니콘서트 서울 공연 및 아시아 투어 연출",
     descEn: "BAEKHO's mini concert in Seoul and its Asia tour.",
     role: [
